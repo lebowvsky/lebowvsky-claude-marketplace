@@ -1,0 +1,8 @@
+*.env
+.env
+.DS_Store
+.tm_properties
+.ftpconfig
+.remote-sync.json
+/.idea/
+/.vscode/

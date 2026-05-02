@@ -1,0 +1,44 @@
+{
+  "name": "allovoisins-cc-tools",
+  "owner": {
+    "name": "Allovoisins CC Tools",
+    "email": "victor.bodinaud@allovoisins.com"
+  },    
+  "plugins": [
+      {
+        "name": "ios-plugins",
+        "source": "./plugins/ios-plugins",
+        "description": "Outils et commandes pour le développement iOS",
+        "keywords": ["ios", "swift", "xcode"],
+        "category": "development"
+      },
+      {
+        "name": "android-plugins",
+        "source": "./plugins/android-plugins",
+        "description": "Outils et commandes pour le développement Android",
+        "keywords": ["android", "kotlin", "java"],
+        "category": "development"
+      },
+      {
+        "name": "web-back-plugins",
+        "source": "./plugins/web-back-plugins",
+        "description": "Outils et commandes pour le développement Web Backend",
+        "keywords": ["backend", "api", "server"],
+        "category": "development"
+      },
+      {
+        "name": "web-front-plugins",
+        "source": "./plugins/web-front-plugins",
+        "description": "Outils et commandes pour le développement Web Frontend",
+        "keywords": ["frontend", "web", "javascript", "typescript", "react"],
+        "category": "development"
+      },
+      {
+        "name": "js-plugins",
+        "source": "./plugins/js-plugins",
+        "description": "Outils et commandes pour le développement Javascript",
+        "keywords": ["javascript", "typescript", "vueJS", "jest"],
+        "category": "development"
+      }
+    ]
+}
