@@ -1,9 +1,8 @@
 {
-  "name": "allovoisins-cc-tools",
+  "name": "claude-code-marketplace",
   "owner": {
-    "name": "Allovoisins CC Tools",
-    "email": "victor.bodinaud@allovoisins.com"
-  },    
+    "name": "Claude Code Marketplace"
+  },
   "plugins": [
       {
         "name": "ios-plugins",
