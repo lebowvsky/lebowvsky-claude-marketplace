@@ -30,14 +30,21 @@
         "name": "web-front-plugins",
         "source": "./plugins/web-front-plugins",
         "description": "Outils et commandes pour le développement Web Frontend",
-        "keywords": ["frontend", "web", "javascript", "typescript", "react"],
+        "keywords": ["frontend", "web", "javascript", "typescript", "react", "vue", "nuxt"],
         "category": "development"
       },
       {
-        "name": "js-plugins",
-        "source": "./plugins/js-plugins",
-        "description": "Outils et commandes pour le développement Javascript",
-        "keywords": ["javascript", "typescript", "vueJS", "jest"],
+        "name": "devops-plugins",
+        "source": "./plugins/devops-plugins",
+        "description": "Outils et skills pour le DevOps et la conteneurisation",
+        "keywords": ["devops", "docker", "containerization", "ci-cd"],
+        "category": "development"
+      },
+      {
+        "name": "miscellaneous",
+        "source": "./plugins/miscellaneous",
+        "description": "Plugins transverses (commit-helper, commit-code, etc.)",
+        "keywords": ["git", "commit", "tooling"],
         "category": "development"
       }
     ]
